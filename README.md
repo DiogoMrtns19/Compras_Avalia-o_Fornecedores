@@ -95,7 +95,7 @@ O mockup apresenta uma proposta de interface
 para as principais funcionalidades do sistema.
 
 Link do protótipo:
-[Consultar Mockup no Figma](COLOCAR_LINK_AQUI)
+[Consultar Mockup no Figma](https://www.figma.com/make/rLAHYwM8kjmhWg9Kuiha1X/Sistema-de-Compras-e-Fornecedores?t=vgLhqHBfhfydeYsi-20&fullscreen=1)
 
 ## 📄 Documentação
 
