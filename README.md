@@ -1,125 +1,257 @@
-# SCAF | Sistema de Compras e Avaliação de Fornecedores
+# 🛒 SCAF | Sistema de Compras e Avaliação de Fornecedores
 
-## 📌 Sobre o Projeto
+## 📌 Apresentação do Projeto
 
 O Sistema de Compras e Avaliação de Fornecedores (SCAF)
-é um projeto académico desenvolvido no âmbito da
-unidade curricular de Introdução à Engenharia de
-Software Industrial.
+é um projeto académico desenvolvido no âmbito da unidade
+curricular de Introdução à Engenharia de Software Industrial,
+pelo grupo TP05.
 
-O projeto tem como objetivo desenvolver e documentar
-um sistema de informação destinado à gestão de compras
-e à avaliação do desempenho de fornecedores.
+O projeto tem como principal objetivo a análise, modelação
+e desenvolvimento de uma solução informática destinada
+à gestão de compras e à avaliação do desempenho dos
+fornecedores.
 
-A solução permite organizar informações relativas
-a fornecedores, produtos, pedidos de compra,
-receções de mercadorias e avaliações de desempenho.
+O sistema procura apoiar as organizações na gestão dos
+seus processos de aquisição, permitindo organizar
+informações relativas a fornecedores, produtos, pedidos
+de compra, receções de mercadorias e avaliações de
+desempenho.
 
-## 🎯 Objetivos
+A solução foi concebida com recurso a técnicas de
+Engenharia de Software, modelação de sistemas e
+implementação de bases de dados relacionais.
 
-Os principais objetivos do projeto são:
+---
 
-- Facilitar a gestão de fornecedores.
-- Organizar os pedidos de compra.
-- Registar produtos e respetivas informações.
-- Controlar as receções de mercadorias.
+## 🎯 Objetivos do Projeto
+
+Os principais objetivos do SCAF são:
+
+- Centralizar a informação relativa aos fornecedores.
+- Facilitar a gestão de produtos e pedidos de compra.
+- Permitir o registo e acompanhamento das receções.
 - Avaliar o desempenho dos fornecedores.
+- Analisar a qualidade dos produtos fornecidos.
+- Verificar o cumprimento dos prazos de entrega.
 - Apoiar a tomada de decisões na seleção de fornecedores.
+- Garantir uma organização estruturada dos dados.
 
-## 🛠️ Tecnologias e Ferramentas
+---
 
-Durante o desenvolvimento do projeto foram utilizadas
-as seguintes ferramentas:
+## 🛠️ Tecnologias e Ferramentas Utilizadas
 
-- Microsoft SQL Server
-- SQL Server Management Studio (SSMS)
-- SQL
-- Draw.io
-- Figma
-- GitHub
-- Microsoft Word
+O desenvolvimento do projeto envolveu as seguintes
+tecnologias e ferramentas:
 
-## 🗄️ Base de Dados
+| Tecnologia | Finalidade |
+|------------|------------|
+| Microsoft SQL Server | Gestão da base de dados |
+| SQL Server Management Studio | Implementação e execução de SQL |
+| SQL | Criação, manipulação e consulta de dados |
+| Draw.io | Desenvolvimento de diagramas |
+| Figma | Desenvolvimento do mockup |
+| Microsoft Word | Elaboração do relatório académico |
+| GitHub | Organização e disponibilização do projeto |
 
-A base de dados, denominada ComprasFornecedores,
-foi implementada em Microsoft SQL Server.
+---
 
-É constituída por seis tabelas principais:
+## 🗄️ Implementação da Base de Dados
 
-1. Fornecedor
-2. Produto
-3. Pedido
-4. LinhaPedido
-5. Receção
-6. Avaliação
+A base de dados do projeto, denominada
+**ComprasFornecedores**, foi desenvolvida em
+Microsoft SQL Server.
 
-Para testar o funcionamento do sistema,
-foram inseridos 160 registos fictícios.
+A sua estrutura é constituída por seis tabelas
+principais:
 
-A implementação inclui:
+1. **Fornecedor:** armazenamento dos dados dos fornecedores.
+2. **Produto:** registo dos produtos disponíveis.
+3. **Pedido:** gestão dos pedidos de compra.
+4. **LinhaPedido:** identificação dos produtos e quantidades de cada pedido.
+5. **Receção:** registo das entregas de mercadorias.
+6. **Avaliação:** armazenamento das avaliações dos fornecedores.
 
-- Criação das tabelas e respetivas relações.
+### 📊 Dados de Teste
+
+Para validar a implementação, foram inseridos
+**160 registos fictícios**, distribuídos da seguinte forma:
+
+| Tabela | Número de Registos |
+|--------|-------------------|
+| Fornecedor | 20 |
+| Produto | 20 |
+| Pedido | 30 |
+| LinhaPedido | 50 |
+| Receção | 20 |
+| Avaliação | 20 |
+| **Total** | **160** |
+
+### 💻 Desenvolvimento SQL
+
+A implementação da base de dados contempla:
+
+- Criação das tabelas.
 - Definição de chaves primárias e estrangeiras.
+- Estabelecimento das relações entre tabelas.
 - Inserção de dados fictícios.
 - Desenvolvimento de 10 consultas SQL.
-- Implementação de 3 Stored Procedures.
+- Implementação de Stored Procedures.
+- Realização de testes de funcionamento.
 
-## 📊 Avaliação de Fornecedores
+---
 
-O sistema contempla a avaliação do desempenho
-dos fornecedores, considerando critérios como:
+## ⭐ Avaliação de Fornecedores
 
-- Qualidade dos produtos fornecidos.
-- Cumprimento dos prazos de entrega.
+Uma das principais funcionalidades do SCAF
+consiste na avaliação do desempenho dos fornecedores.
 
-A avaliação permite analisar o desempenho
-dos fornecedores e apoiar decisões futuras.
+O processo de avaliação considera dois critérios:
 
-## 📐 Modelação do Sistema
+- **Qualidade:** avaliação da qualidade dos produtos fornecidos.
+- **Cumprimento dos prazos:** avaliação do desempenho
+  relativamente aos prazos de entrega.
 
-O projeto inclui diferentes elementos de modelação:
+A avaliação global é determinada através da
+média aritmética dos critérios considerados.
 
-- Diagrama de Classes.
-- Diagrama de Casos de Uso.
-- Modelo Entidade-Relação (MER).
+**Fórmula:**
 
-Estes elementos permitem representar
-a estrutura e o funcionamento do sistema.
+Avaliação Global = (Qualidade + Cumprimento dos Prazos) / 2
 
-## 💻 Mockup
+Este método permite obter uma classificação global
+do desempenho de cada fornecedor.
 
-Foi desenvolvido um protótipo visual do SCAF
-através da ferramenta Figma.
+---
 
-O mockup apresenta uma proposta de interface
-para as principais funcionalidades do sistema.
+## 📐 Análise e Modelação do Sistema
 
-Link do protótipo:
-[Consultar Mockup no Figma](https://www.figma.com/make/rLAHYwM8kjmhWg9Kuiha1X/Sistema-de-Compras-e-Fornecedores?t=vgLhqHBfhfydeYsi-20&fullscreen=1)
+Durante o desenvolvimento do projeto foram
+elaborados diferentes elementos de modelação,
+nomeadamente:
+
+### Diagrama de Casos de Uso
+
+Representa as principais funcionalidades do sistema
+e as interações entre os utilizadores e o SCAF.
+
+### Diagrama de Classes
+
+Apresenta a estrutura conceptual do sistema,
+identificando as classes, os seus atributos
+e as relações existentes.
+
+### Modelo Entidade-Relação (MER)
+
+Representa a organização lógica da base de dados,
+incluindo as entidades, os atributos e as
+relações estabelecidas.
+
+**Nota:** Todos os diagramas encontram-se
+integrados no relatório final do projeto.
+
+---
+
+## 🎨 Protótipo e Interface
+
+Foi desenvolvido um mockup do SCAF através
+da ferramenta Figma.
+
+O protótipo tem como objetivo representar
+visualmente a interface do sistema e demonstrar
+a organização das principais funcionalidades.
+
+O mockup contempla áreas relacionadas com:
+
+- Autenticação de utilizadores.
+- Página inicial do sistema.
+- Gestão de fornecedores.
+- Gestão de produtos.
+- Gestão de pedidos.
+- Registo de receções.
+- Avaliação de fornecedores.
+
+### 🔗 Acesso ao Mockup
+
+O link de acesso ao protótipo encontra-se
+disponível na pasta:
+
+[📁 Consultar Mockup](03_Mockup)
+
+---
+
+## 📁 Organização do Repositório
+
+O repositório encontra-se organizado em três
+diretórios principais, de forma a facilitar
+a consulta dos diferentes componentes do projeto.
+
+### 📄 01_Relatorio
+
+Contém o relatório académico completo do SCAF.
+
+Inclui a contextualização do projeto, os requisitos,
+a modelação do sistema, os diagramas, a implementação
+da base de dados, os testes e as conclusões.
+
+➡️ [Consultar Relatório](01_Relatorio)
+
+### 🗄️ 02_Base_de_Dados
+
+Contém os scripts SQL utilizados na implementação
+da base de dados ComprasFornecedores.
+
+Inclui os scripts de criação das tabelas,
+inserção de dados, consultas SQL e Stored Procedures.
+
+➡️ [Consultar Base de Dados](02_Base_de_Dados)
+
+### 🎨 03_Mockup
+
+Contém a documentação e o link de acesso
+ao protótipo desenvolvido no Figma.
+
+➡️ [Consultar Mockup](03_Mockup)
+
+---
 
 ## 📄 Documentação
 
-O relatório académico apresenta:
+O relatório final apresenta detalhadamente
+o processo de desenvolvimento do projeto,
+desde a identificação do problema até à
+implementação e validação da solução proposta.
 
-- Descrição e contextualização do problema.
-- Requisitos do sistema.
-- Processo de desenvolvimento.
+A documentação inclui:
+
+- Introdução e contextualização.
+- Objetivos do sistema.
+- Levantamento e análise dos requisitos.
+- Identificação dos atores e casos de uso.
 - Modelação do sistema.
-- Implementação da base de dados.
-- Consultas SQL e Stored Procedures.
-- Testes realizados.
+- Desenvolvimento da base de dados.
+- Implementação SQL.
+- Testes e validação.
 - Desenvolvimento do mockup.
-- Conclusões do projeto.
+- Conclusões.
 
-## 👨‍💻 Autoria
+---
 
-Projeto académico desenvolvido no âmbito da
-unidade curricular de Introdução à Engenharia
-de Software Industrial.
+## 👥 Equipa de Desenvolvimento
 
-## 📚 Finalidade
+**Grupo*
+Sistema de Compras e Avaliação de Fornecedores
 
-Este projeto foi desenvolvido exclusivamente
-para fins académicos.
+**Ano Letivo:** 2026/2027
 
-Os dados utilizados na base de dados são fictícios.
+---
+
+## 📚 Finalidade Académica
+
+O SCAF foi desenvolvido exclusivamente para
+fins académicos, no âmbito da unidade curricular
+de Introdução à Engenharia de Software Industrial.
+
+Os dados utilizados na implementação e nos
+testes são fictícios e destinam-se apenas
+à demonstração do funcionamento do sistema.
