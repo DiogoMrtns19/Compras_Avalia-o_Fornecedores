@@ -28,7 +28,7 @@ Figma
 
 ## 🔗 Acesso ao Mockup
 
-[Clicar aqui para visualizar o protótipo](COLOCAR_LINK_AQUI)
+[Clicar aqui para visualizar o protótipo](https://www.figma.com/make/rLAHYwM8kjmhWg9Kuiha1X/Sistema-de-Compras-e-Fornecedores?t=vgLhqHBfhfydeYsi-20&fullscreen=1)
 
 ## 📚 Nota
 
